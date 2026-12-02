@@ -27,7 +27,7 @@ The chef, a sous chef or the food-and-beverage manager runs it when updated supp
 
 ## What they supply
 
-- **The ingredient price list.** One row per ingredient with its unit, prior price, current price and supplier, the date of the change and, if known, whether it is the same product as before.
+- **The ingredient price list,** exported from your restaurant inventory or purchasing system, or the list you keep. One row per ingredient with its unit, prior price, current price and supplier, the date of the change and, if known, whether it is the same product as before.
 - **The recipes.** One row per ingredient line: the dish, the ingredient, the quantity and the unit.
 - **The dish list.** One row per dish: the portions a batch makes and, if you want cost shown as a share, the menu price as it stands today.
 - **Your costing rules** in a few lines, such as whether recipe quantities are as purchased or edible portion.
